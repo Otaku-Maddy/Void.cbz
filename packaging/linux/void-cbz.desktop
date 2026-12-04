@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Void.cbz
+Comment=Offline manga and comic reader
+Exec=void-cbz %F
+Icon=void-cbz
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=application/vnd.comicbook+zip;application/x-cbz;
+StartupNotify=true

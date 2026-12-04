@@ -1,0 +1,61 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Build directories
+build/
+build-*/
+dist/
+dist-*/
+release/
+release-*/
+*.spec
+
+# Compiled installers
+*.exe
+*.deb
+*.AppImage
+*.sha256
+
+# Personal manga archives
+*.cbz
+*.cbr
+*.zip
+
+# Database and application data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+data/
+backups/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.bak
+*.tmp
+README.old.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
